@@ -1,23 +1,19 @@
-export default function Header(){
+import React from 'react';
+import { Link } from 'react-router-dom';
 
-    return(
-       <header className="app-header">
-            <div className="flex items-center gp-3">
-                <span className="material-symbols-outlined text-on-surface-variant cursor-alias">menu</span>
-                <div className="header-brand">EduFlow || Udemy</div>
-            </div>
-            <div className="flex items-center gap-4">
-                <span className="material-symbols-outlined text-on-surface-variant cursor-alias">
-                    notifications
-                </span>
-                <div className="flex items-center">
-                    <span className="material-symbols-outlined text-on-surface-variant cursor-alias">
-                        search
-                    </span>
-                </div>
-            </div>
-       </header>
-
-    )
-
+export default function Header() {
+  return (
+    <header className="app-header">
+      <div className="header-left">
+        <span className="material-symbols-outlined header-icon">menu</span>
+        <Link to="/" className="header-brand">EduFlow</Link>
+      </div>
+      <div className="header-right">
+        <span className="material-symbols-outlined header-icon">notifications</span>
+        <div className="flex-center">
+          <span className="material-symbols-outlined header-icon">search</span>
+        </div>
+      </div>
+    </header>
+  );
 }
