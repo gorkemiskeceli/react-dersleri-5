@@ -48,30 +48,40 @@ export default function Home() {
       </section>
       <section>
         <div className="section-header">
-            <h2 className="text-headline-md">Popüler Kurslar</h2>
-            <div className="section-link">Tümünü Gör</div>
+          <h2 className="text-headline-md">Popüler Kurslar</h2>
+          <div className="section-link">Tümünü Gör</div>
         </div>
         <div className="courses-scroll-container no-scrollbar">
-            <div className="course-card">
-                <div className="course-card-img-wrapper">
-                   <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhQPwyGG5o1HbU4-h8MOObahKD78oEfMkzeLMvXSACqNXpNwa_OpT0APRj2Jr3r44OU3F6YjJSCZ_RMVXDOYGn7EoJDnE9T1SUZYRt4_qM0lCiofbNH7sfGjxGyUoPnrJ1ORx5z3V7CRCvIGW9z9_tsxqmcSBgKE6XDI3RslRpv7qVcj76JGDPXbAVUVcs-RavQ1DKAagNuntoUJsmoP23IPpJ8zyoNBI0nBVWOHo411oRWWaszwKtHuTG7FU36YLDQCLg2m-8Q9VW" className="course-card-img"></img>
-                   <span className="badge-bestseller-absolute">Çok Satan</span>
-                </div>
-                <div className="course-card-info">
-                    <div className="course-card-title">İleri Seviye React.js</div>
-                    <p className="course-card-autohr">Muhammet Görkem İSKEÇELİ</p>
-                    <div className="course-card-rating-row">
-                        <span className="text-label-md text-secondary">4.9</span>
-                        <div className="course-cart-rating-stars">
-                            <span className="material-symbols-outlined">star</span>
-                            <span className="material-symbols-outlined">star</span>
-                            <span className="material-symbols-outlined">star</span>
-                            <span className="material-symbols-outlined">star</span>
-                            <span className="material-symbols-outlined">star_half</span>
-                        </div>
-                    </div>
-                </div>
+          <div className="course-card">
+            <div className="course-card-img-wrapper">
+              <img
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhQPwyGG5o1HbU4-h8MOObahKD78oEfMkzeLMvXSACqNXpNwa_OpT0APRj2Jr3r44OU3F6YjJSCZ_RMVXDOYGn7EoJDnE9T1SUZYRt4_qM0lCiofbNH7sfGjxGyUoPnrJ1ORx5z3V7CRCvIGW9z9_tsxqmcSBgKE6XDI3RslRpv7qVcj76JGDPXbAVUVcs-RavQ1DKAagNuntoUJsmoP23IPpJ8zyoNBI0nBVWOHo411oRWWaszwKtHuTG7FU36YLDQCLg2m-8Q9VW"
+                className="course-card-img"
+              ></img>
+              <span className="badge-bestseller-absolute">Çok Satan</span>
             </div>
+            <div className="course-card-info">
+              <div className="course-card-title">İleri Seviye React.js</div>
+              <p className="course-card-autohr">Muhammet Görkem İSKEÇELİ</p>
+              <div className="course-card-rating-row">
+                <span className="text-label-md text-secondary">4.9</span>
+                <div className="course-cart-rating-stars">
+                  <span className="material-symbols-outlined">star</span>
+                  <span className="material-symbols-outlined">star</span>
+                  <span className="material-symbols-outlined">star</span>
+                  <span className="material-symbols-outlined">star</span>
+                  <span className="material-symbols-outlined">star_half</span>
+                </div>
+                <span className="text-caption text-outline">(2.589)</span>
+              </div>
+              <div className="course-card-footer">
+                <span className="text-headline-md text-primary">259.99 TL</span>
+                <span className="material-symbols-outlined course-card-fav-btn">
+                  favorite
+                </span>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
     </div>
