@@ -13,6 +13,8 @@ export default function CourseDetail() {
       .then(data => {
         const found = data.find(c => c.id === id);
         setCourse(found);
+      
+      
       });
 
     const enrolled = JSON.parse(localStorage.getItem('enrolled_courses') || '[]');
